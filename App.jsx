@@ -1,14 +1,11 @@
-import Home from "./Home";
-import About from "./About";
-import Contact from "./Contact";
+import React from 'react';
+import Products from './Products';
 
 function App() {
   return (
-    <div>
-      <h1>My First React App </h1>
-      <Home />
-      <About />
-      <Contact />
+    <div className="App">
+      <h1>React Products App</h1>
+      <Products />
     </div>
   );
 }
